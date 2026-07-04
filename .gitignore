@@ -1,18 +1,12 @@
-# Environment variables
-.env
-.env.*
+# Ignore everything
+*
 
-# Python (if applicable)
-__pycache__/
-*.pyc
-venv/
-.venv/
+# Keep Python files
+!*.py
 
-# Node.js (if applicable)
-node_modules/
+# Keep this file
+!.gitignore
 
-# VS Code
-.vscode/
 
-# macOS
-.DS_Store
+
+
