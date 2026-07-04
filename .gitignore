@@ -1,0 +1,18 @@
+# Environment variables
+.env
+.env.*
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node.js (if applicable)
+node_modules/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
